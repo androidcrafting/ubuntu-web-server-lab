@@ -134,4 +134,3 @@ cd /var/www/html
 ls -l
 ```
 
-**Security note:** Never store database passwords or other secrets in this documentation or in the GitHub repository.
